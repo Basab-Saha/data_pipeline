@@ -3,9 +3,9 @@ data_pipeline:
   outputs:
     dev:
       type: snowflake
-      account: cp50713.ap-southeast-1
-      user: Basab99
-      password: Basabwillwin@2003
+      account: xxxxxxx
+      user: xxxxxxxx
+      password: xxxxxxxxx
       role: dbt_role
       database: dbt_db
       warehouse: dbt_wh
